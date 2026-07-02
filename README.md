@@ -15,7 +15,7 @@ En local temporaire :
 1. Ouvrir `about:debugging` → **Ce Firefox** → **Charger un module complémentaire temporaire…**
 2. Choisir le `manifest.json` (ou un `.xpi` construit avec `./build.sh` ou sur PowerShell `.\build.bat`).
 
-Sinon via le store de Firefox : 
+Sinon via le store de Firefox : [lien à venir] ou télécharger et installer XPI validé par Mozilla
 
 
 
