@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Concerts-Metal → Calendrier",
+  "author": "github.com/Pradervand",
+  "version": "1.0.0",
+  "description": "Ajoute un bouton sur les pages concert de concerts-metal.com pour enregistrer l'évènement dans Google Agenda ou en fichier .ics (pré-rempli depuis la page).",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "concerts-metal-calendar@pradervand.github.io",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "host_permissions": [
+    "https://www.concerts-metal.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.concerts-metal.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
